@@ -1,5 +1,7 @@
 # windows-setup
 
+Archived (2026-12-14): this setup now lives in fleet (config/hosts/pc), applied with `fleet apply pc`.
+
 New-machine bootstrap: Mac-style keys on Windows (Alt as Cmd) via AutoHotkey,
 plus apps, PowerShell profile, Windows Terminal look and a few Explorer tweaks.
 
